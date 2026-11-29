@@ -9,7 +9,7 @@
       <div>
         <h1 class="text-3xl font-bold sm:text-5xl">Meus projetos!</h1>
         <p class="py-6">
-          Vejas alguns projetos que desenvolvi ao longo da minha jornada, explorando ideias, desafios e soluções através
+          Veja alguns projetos que desenvolvi ao longo da minha jornada, explorando ideias, desafios e soluções através
           do código.
         </p>
         <button

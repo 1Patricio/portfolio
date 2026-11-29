@@ -1,6 +1,6 @@
 <template>
   <div class="navbar bg-secondary text-primary-content px-4">
-    <div class="flex-1 flex items-center gap-2">
+    <div class="flex-1 min-w-0 flex items-center gap-2">
       <div class="dropdown">
 
         <div tabindex="0" role="button" class="btn btn-ghost btn-circle">
@@ -13,7 +13,8 @@
       </div>
 
       <button class="btn btn-ghost text-sm md:text-xl text-white">
-        Portfólio de Anderson Patricio
+        <span class="md:hidden">Anderson Patricio</span>
+        <span class="hidden md:inline">Portfólio de Anderson Patricio</span>
       </button>
     </div>
 
@@ -33,7 +34,7 @@
       </p>
     </div>
 
-    <div class="flex-1 flex justify-end">
+    <div class="flex-none md:flex-1 flex justify-end ml-2">
       <label class="flex cursor-pointer items-center gap-1">
         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
           fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
