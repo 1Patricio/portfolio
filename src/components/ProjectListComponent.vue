@@ -75,8 +75,8 @@
       </div>
 
       <div>
-        <h1 class="text-3xl font-bold sm:text-5xl">Plug Go!</h1>
-        <h6 class="text-sm font-mono sm:text-sm mt-1">Aplicativo para reservas de eletropontos para carros elétricos</h6>
+        <h2 class="text-3xl font-bold sm:text-5xl">Plug Go!</h2>
+        <p class="text-sm font-mono sm:text-sm mt-1">Aplicativo para reservas de eletropontos para carros elétricos</p>
         <p class="py-6" style="max-width: 1900px;">
           Desenvolvi o Plug-Go, um aplicativo completo para reserva de pontos de recarga de veículos elétricos. Focado em boas práticas, utilizei injeção de dependência para um código escalável e de fácil manutenção, integração com <b>Firebase Auth</b> para autenticação segura. Um projeto que demonstra a construção de uma aplicação mobile robusta e moderna com <b>Flutter</b>. Para o backend, desenvolvi uma API feita em <b>Java</b>, Spring Boot e PostgreSQL.
         </p>
@@ -116,7 +116,7 @@
         O seu navegador não suporta a tag de vídeo
       </video>
       <div>
-        <h1 class="text-3xl font-bold sm:text-5xl">MVP Rick and Morty!</h1>
+        <h2 class="text-3xl font-bold sm:text-5xl">MVP Rick and Morty!</h2>
         <p class="py-6">
           Desenvolvi um MVP em <b>Vue.js</b> para buscar personagens e episódios da API Rick and Morty. Arquitetura componentizada (SFCs), roteamento organizado, layout reutilizável e uso de DaisyUI | Tailwind para consistência visual. Segui boas práticas de SEO (meta tags), acessibilidade (roles semânticos) e carregamento assíncrono, com foco em código limpo, performance e escalabilidade
         </p>
@@ -208,8 +208,8 @@
       </div>
 
       <div>
-        <h1 class="text-2xl font-bold sm:text-5xl">Associação Acadêmica <br>Atlética Buggers!</h1>
-        <h6 class="text-sm font-mono sm:text-sm mt-1">1ª Associação Acadêmica do curso de ADS da ULBRA</h6>
+        <h2 class="text-2xl font-bold sm:text-5xl">Associação Acadêmica <br>Atlética Buggers!</h2>
+        <p class="text-sm font-mono sm:text-sm mt-1">1ª Associação Acadêmica do curso de ADS da ULBRA</p>
         <p class="py-6">
           Fundador da 1ª Associação Acadêmica do curso de Análise e Desenvolvimento de Sistemas da ULBRA. O projeto nasceu da necessidade de criar um senso de comunidade entre os alunos do curso através de eventos, produtos e palestras
         </p>
@@ -239,7 +239,7 @@
         O seu navegador não suporta a tag de vídeo
       </video>
       <div>
-        <h1 class="text-3xl font-bold sm:text-5xl">Cards Marketplace!</h1>
+        <h2 class="text-3xl font-bold sm:text-5xl">Cards Marketplace!</h2>
         <p class="py-6">
           Desenvolvi uma aplicação completa em <b>Vue.js</b> para negociação e troca de cartas colecionáveis (Cards Marketplace). Utilizei arquitetura componentizada (SFCs), roteamento organizado com guardas de autenticação, layouts reutilizáveis e <b>Quasar Framework</b> para uma interface responsiva.
           O projeto segue boas práticas de desenvolvimento moderno, incluindo tipagem estática com <b>TypeScript</b>, gerenciamento de estado reativo via <b>Pinia</b> e carregamento otimizado (uso de Virtual Scroll)
@@ -270,7 +270,7 @@
       </video>
 
       <div>
-        <h1 class="text-2xl font-bold sm:text-5xl">Open Stock</h1>
+        <h2 class="text-2xl font-bold sm:text-5xl">Open Stock</h2>
         <p class="py-6">
           Projeto consiste em gestão básica de produtos e categorias construída com Vue 3, Vuetify e Vite. O projeto demonstra uma arquitetura moderna e escalável, integrando autenticação JWT e API REST, seguindo boas práticas de desenvolvimento frontend com ESLint e Prettier.
         </p>

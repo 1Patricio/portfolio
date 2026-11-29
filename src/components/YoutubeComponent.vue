@@ -9,7 +9,7 @@
         hei
       />
       <div>
-        <h1 class="text-3xl font-bold sm:text-5xl">Canal Youtube!</h1>
+        <h2 class="text-3xl font-bold sm:text-5xl">Canal Youtube!</h2>
         <p class="py-6">
           Aqui eu compartilho conteúdos sobre JavaScript para iniciantes, explicando de forma simples e direta tudo aquilo que eu gostaria de ter aprendido no começo.
           <br>
